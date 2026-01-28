@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "title": "Cuenta de Ahorro Digital",
+        "price": 0,
+        "category": "Cuenta",
+        "image": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 2,
+        "title": "Cuenta Corriente Premium",
+        "price": 0,
+        "category": "Cuenta",
+        "image": "https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 3,
+        "title": "Crédito Personal",
+        "price": 10000,
+        "category": "Crédito",
+        "image": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 4,
+        "title": "Crédito Hipotecario",
+        "price": 150000,
+        "category": "Crédito",
+        "image": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 5,
+        "title": "Crédito Vehicular",
+        "price": 25000,
+        "category": "Crédito",
+        "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 6,
+        "title": "Tarjeta de Crédito Clásica",
+        "price": 0,
+        "category": "Tarjeta",
+        "image": "https://images.unsplash.com/photo-1556742044-3c52d6e88c62?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 7,
+        "title": "Tarjeta de Crédito Oro",
+        "price": 0,
+        "category": "Tarjeta",
+        "image": "https://images.unsplash.com/photo-1561414927-6d86591d0c4f?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 8,
+        "title": "Tarjeta de Crédito Platinum",
+        "price": 0,
+        "category": "Tarjeta",
+        "image": "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 9,
+        "title": "Cuenta Sueldo",
+        "price": 0,
+        "category": "Cuenta",
+        "image": "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+        "id": 10,
+        "title": "Crédito Empresarial",
+        "price": 50000,
+        "category": "Crédito",
+        "image": "https://images.unsplash.com/photo-1454165833767-027ffea9e578?auto=format&fit=crop&w=800&q=80"
+    }
+]
